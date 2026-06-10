@@ -4,47 +4,47 @@
 # ---------------------------------------------------------------------------
 # Request Settings
 # ---------------------------------------------------------------------------
-request-timeout: 60        # seconds before a pending request automatically expires
-cooldown: 10               # seconds a player must wait between sending requests (0 = disabled)
-default-accepting: true    # default toggle state for players who have never used /tptoggle
-allow-multiple-incoming: true  # whether a player can receive requests from multiple senders at once
+request-timeout: 60 # seconds before a pending request automatically expires
+cooldown: 10 # seconds a player must wait between sending requests (0 = disabled)
+default-accepting: true # default toggle state for players who have never used /tptoggle
+allow-multiple-incoming: true # whether a player can receive requests from multiple senders at once
 
 # ---------------------------------------------------------------------------
 # Warm-up (applied to the teleporting player after a request is accepted)
 # ---------------------------------------------------------------------------
-warmup-seconds: 3          # countdown in seconds before teleportation occurs (0 = instant)
-cancel-on-move: true       # whether moving during the warm-up cancels the teleport
+warmup-seconds: 3 # countdown in seconds before teleportation occurs (0 = instant)
+cancel-on-move: true # whether moving during the warm-up cancels the teleport
 
 # ---------------------------------------------------------------------------
 # Costs
 # Costs are charged to the teleporting player:
-#   - TPA  → the sender teleports, so the sender pays
-#   - TPAHERE → the target teleports, so the target pays
+#   - TPA -> the sender teleports, so the sender pays
+#   - TPAHERE -> the target teleports, so the target pays
 #
 # IMPORTANT: If currency-cost is greater than 0 but Vault is not detected,
 # ZenTPA will log a warning on startup and on /zentpa reload.
 # Players will NOT be charged money in that case, but the teleport will proceed.
 # ---------------------------------------------------------------------------
-hunger-cost: 0        # hunger points consumed (0-20, 0 = disabled)
-xp-cost: 0            # experience levels consumed (0 = disabled)
-currency-cost: 0      # money deducted — requires Vault + an economy plugin (0 = disabled)
-require-costs: false  # if true, bypass permissions are ignored and costs are always enforced
+hunger-cost: 0 # hunger points consumed (0-20, 0 = disabled)
+xp-cost: 0 # experience levels consumed (0 = disabled)
+currency-cost: 0 # money deducted — requires Vault + an economy plugin (0 = disabled)
+require-costs: false # if true, bypass permissions are ignored and costs are always enforced
 
 # ---------------------------------------------------------------------------
 # Post-teleport Effects
 # ---------------------------------------------------------------------------
-blindness-duration: 0       # seconds of blindness after teleport (0 = disabled)
-nausea-duration: 0          # seconds of nausea after teleport (0 = disabled)
-invulnerability-seconds: 2  # seconds of resistance after teleport (0 = disabled)
-fire-resistance-seconds: 0  # seconds of fire resistance after teleport (0 = disabled)
+blindness-duration: 0 # seconds of blindness after teleport (0 = disabled)
+nausea-duration: 0 # seconds of nausea after teleport (0 = disabled)
+invulnerability-seconds: 2 # seconds of resistance after teleport (0 = disabled)
+fire-resistance-seconds: 0 # seconds of fire resistance after teleport (0 = disabled)
 
 # ---------------------------------------------------------------------------
 # Titles
 # ---------------------------------------------------------------------------
-enable-titles: true    # show titles to the teleporting player during warm-up
-title-fade-in: 10      # ticks for title to fade in
-title-stay: 40         # ticks for title to stay on screen
-title-fade-out: 10     # ticks for title to fade out
+enable-titles: true # show titles to the teleporting player during warm-up
+title-fade-in: 10 # ticks for title to fade in
+title-stay: 40 # ticks for title to stay on screen
+title-fade-out: 10 # ticks for title to fade out
 
 # ---------------------------------------------------------------------------
 # Sounds
@@ -53,14 +53,14 @@ title-fade-out: 10     # ticks for title to fade out
 # ---------------------------------------------------------------------------
 enable-sounds: true
 sounds:
-    request-sent:     "BLOCK_NOTE_BLOCK_HAT"       # played to sender when they send a request
-    request-received: "BLOCK_NOTE_BLOCK_PLING"     # played to target when they receive a request
-    accepted:         "ENTITY_PLAYER_LEVELUP"      # played to both parties on accept
-    denied:           "BLOCK_NOTE_BLOCK_BASS"      # played to both parties on deny
-    cancelled:        "BLOCK_NOTE_BLOCK_BASS"      # played when a request is cancelled or times out
-    teleport:         "ENTITY_ENDERMAN_TELEPORT"   # played to teleporter on arrival
+    request-sent: "BLOCK_NOTE_BLOCK_HAT" # played to sender when they send a request
+    request-received: "BLOCK_NOTE_BLOCK_PLING" # played to target when they receive a request
+    accepted: "ENTITY_PLAYER_LEVELUP" # played to both parties on accept
+    denied: "BLOCK_NOTE_BLOCK_BASS" # played to both parties on deny
+    cancelled: "BLOCK_NOTE_BLOCK_BASS" # played when a request is cancelled or times out
+    teleport: "ENTITY_ENDERMAN_TELEPORT" # played to teleporter on arrival
 
 # ---------------------------------------------------------------------------
 # Advanced
 # ---------------------------------------------------------------------------
-debug: false  # verbose console logging for every TPA event and state change
+debug: false # verbose console logging for every TPA event and state change

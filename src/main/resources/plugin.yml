@@ -1,5 +1,5 @@
 name: ZenTPA
-version: v1.0.0-alpha.1+mc1.21
+version: v1.0.0-alpha.1+mc1.21-26.1.2
 main: me.maybeizen.ZenTPA.ZenTPA
 api-version: "1.21"
 description: A simple, interactive teleport-request (TPA) plugin for Paper servers

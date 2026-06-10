@@ -52,9 +52,6 @@ tasks.shadowJar {
     archiveClassifier.set("")
     archiveVersion.set(pluginVersion)
 
-    // Relocate the SQLite JDBC driver to avoid classloader conflicts
-    relocate("org.sqlite", "me.maybeizen.ZenTPA.libs.sqlite")
-    // Ensure JDBC ServiceLoader descriptor is updated after relocation
     mergeServiceFiles()
 
     manifest {
