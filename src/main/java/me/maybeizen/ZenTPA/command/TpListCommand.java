@@ -1,0 +1,36 @@
+package me.maybeizen.ZenTPA.command;
+
+import com.mojang.brigadier.Command;
+import com.mojang.brigadier.tree.LiteralCommandNode;
+import io.papermc.paper.command.brigadier.CommandSourceStack;
+import io.papermc.paper.command.brigadier.Commands;
+import me.maybeizen.ZenTPA.ZenTPA;
+import me.maybeizen.ZenTPA.config.MessageManager;
+import me.maybeizen.ZenTPA.manager.RequestManager;
+import org.bukkit.entity.Player;
+
+import java.util.List;
+
+@SuppressWarnings("UnstableApiUsage")
+public class TpListCommand {
+
+    public static void register(Commands commands, ZenTPA plugin) {
+        MessageManager messageManager = plugin.getMessageManager();
+        RequestManager requestManager = plugin.getRequestManager();
+
+        LiteralCommandNode<CommandSourceStack> node = Commands.literal("tplist")
+                .requires(source -> source.getSender().hasPermission("zentpa.use"))
+                .executes(ctx -> {
+                    if (!(ctx.getSource().getSender() instanceof Player player)) {
+                        messageManager.send(ctx.getSource().getSender(), "player-only");
+                        return Command.SINGLE_SUCCESS;
+                    }
+
+                    requestManager.list(player);
+                    return Command.SINGLE_SUCCESS;
+                })
+                .build();
+
+        commands.register(node, "List your pending TPA requests", List.of());
+    }
+}

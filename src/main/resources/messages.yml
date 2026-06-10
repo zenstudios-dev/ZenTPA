@@ -1,0 +1,162 @@
+prefix: "&d&lZENTPA &8» &r"
+
+# ---------------------------------------------------------------------------
+# General
+# ---------------------------------------------------------------------------
+player-only: "&cThis command can only be used by players."
+no-permission: "&cYou don't have permission to use this command."
+player-not-found: "&cPlayer not found."
+cannot-target-self: "&cYou cannot send a TPA request to yourself."
+
+# ---------------------------------------------------------------------------
+# Sending Requests
+# ---------------------------------------------------------------------------
+# %player% = the target's name
+request-sent: "&7Request sent to &d%player%&7. They have &e%timeout% &7seconds to respond."
+
+# %player% = the sender's name  (shown when toggle is OFF)
+target-not-accepting: "&c%player% is not accepting teleport requests right now."
+
+# Sender already has an active outgoing request
+already-sent: "&cYou already have a pending request. Use &e/tpcancel &cto cancel it first."
+
+# Cooldown — %time% = seconds remaining
+cooldown: "&cYou must wait &e%time% &cseconds before sending another request."
+
+# If allow-multiple-incoming is false and target already has a pending request
+target-has-pending: "&c%player% already has a pending request from another player."
+
+# ---------------------------------------------------------------------------
+# Receiving Requests
+# Shown to the target when a /tpa request arrives.
+# %sender% = the sender's name
+# These messages use MiniMessage format to render clickable buttons.
+# ---------------------------------------------------------------------------
+request-received: "<gray>%sender% wants to teleport <yellow>to you</yellow>.</gray> <click:run_command:'/tpaccept %sender%'><hover:show_text:'<green>Click to accept</green>'><green>[✔ Accept]</green></hover></click> <gray>|</gray> <click:run_command:'/tpdeny %sender%'><hover:show_text:'<red>Click to deny</red>'><red>[✘ Deny]</red></hover></click>"
+
+# Shown to the target when a /tpahere request arrives.
+# %sender% = the sender's name
+request-received-here: "<gray>%sender% wants <yellow>you to teleport to them</yellow>.</gray> <click:run_command:'/tpaccept %sender%'><hover:show_text:'<green>Click to accept</green>'><green>[✔ Accept]</green></hover></click> <gray>|</gray> <click:run_command:'/tpdeny %sender%'><hover:show_text:'<red>Click to deny</red>'><red>[✘ Deny]</red></hover></click>"
+
+# Shown to the sender when a /tpahere request is sent.
+# %player% = the target's name
+request-sent-here: "&7Request sent to &d%player%&7 — they have &e%timeout% &7seconds to accept."
+
+# ---------------------------------------------------------------------------
+# Accepting Requests
+# ---------------------------------------------------------------------------
+# No pending requests at all
+no-pending: "&cYou have no pending teleport requests."
+
+# Multiple pending requests — player must specify a name
+multiple-pending: "&cYou have multiple pending requests. Use &e/tpaccept <player>&c to specify."
+
+# No request from that specific player
+no-pending-from: "&cYou have no pending request from &e%player%&c."
+
+# Sender disconnected before target accepted
+sender-offline: "&cThat player has disconnected. Request cancelled."
+
+# Shown to the requester (TPA: you are the teleporter)
+request-accepted: "&a%player% &7accepted your request! Teleporting..."
+
+# Shown to the acceptor (TPA: they are the destination)
+request-accepted-target: "&7You accepted &a%player%&7's request."
+
+# Shown to the requester in a TPA_HERE (they are the destination)
+request-accepted-here: "&a%player% &7accepted and is teleporting to you!"
+
+# Shown to the acceptor in a TPA_HERE (they are the teleporter)
+request-accepted-here-target: "&7You accepted &a%player%&7's request. Teleporting to them..."
+
+# ---------------------------------------------------------------------------
+# Denying Requests
+# ---------------------------------------------------------------------------
+# Shown to the requester when their request is denied
+request-denied: "&c%player% &7denied your teleport request."
+
+# Shown to the denier
+request-denied-target: "&7You denied &c%player%&7's request."
+
+# ---------------------------------------------------------------------------
+# Cancelling (sender cancels their own outgoing request)
+# ---------------------------------------------------------------------------
+# Shown to the sender
+request-cancelled: "&7Your teleport request has been cancelled."
+
+# Shown to the original target
+request-cancelled-target: "&7%player%&7's teleport request was cancelled."
+
+# No active outgoing request to cancel
+no-outgoing: "&cYou don't have an active outgoing request to cancel."
+
+# ---------------------------------------------------------------------------
+# Expiry (request timed out)
+# ---------------------------------------------------------------------------
+# Shown to the sender
+request-expired: "&7Your request to &e%player% &7has expired."
+
+# Shown to the target
+request-expired-target: "&7%player%&7's request to you has expired."
+
+# ---------------------------------------------------------------------------
+# Warm-up / Teleport
+# ---------------------------------------------------------------------------
+# Shown when warm-up begins — %seconds% = total warm-up time
+teleport-warmup: "&7Teleporting in &d&l%seconds%s &8· &cDon't move!"
+
+# Shown each second during countdown — %seconds% = seconds remaining
+teleport-countdown: "&7Teleporting in &d&l%seconds%&7..."
+
+# Shown on successful arrival
+teleport-success: "&aTeleported! &7Enjoy the journey."
+
+# Shown when the warm-up is cancelled due to player movement
+teleport-cancelled: "&cTeleport cancelled! &7You moved."
+
+# Title shown during warm-up
+title-teleporting: "&d&lTELEPORTING..."
+subtitle-teleporting: "&7Don't move!"
+
+# Title shown after successful teleport
+title-success: "&a&lTELEPORTED!"
+subtitle-success: "&7Enjoy the journey."
+
+# Title shown when warm-up is cancelled
+title-cancelled: "&c&lCANCELLED!"
+subtitle-cancelled: "&7You moved during the warm-up."
+
+# ---------------------------------------------------------------------------
+# Toggle
+# ---------------------------------------------------------------------------
+toggle-on: "&aTeleport requests &aenabled&a. Players can now send you requests."
+toggle-off: "&cTeleport requests &cdisabled&c. Players cannot send you requests."
+
+# ---------------------------------------------------------------------------
+# List  (/tplist)
+# ---------------------------------------------------------------------------
+list-header: "&8&m---&r &d&lTPA Requests &8&m---"
+list-empty: "&7You have no pending teleport requests."
+list-footer: "&8&m-----------------------"
+
+# Incoming TPA (sender wants to come to you) — %sender% = their name
+list-entry-incoming: "  <gray>» </gray><yellow>%sender%</yellow><gray> → you</gray>  <click:run_command:'/tpaccept %sender%'><hover:show_text:'<green>Accept request</green>'><green>[✔]</green></hover></click> <click:run_command:'/tpdeny %sender%'><hover:show_text:'<red>Deny request</red>'><red>[✘]</red></hover></click>"
+
+# Incoming TPAHERE (sender wants you to go to them) — %sender% = their name
+list-entry-incoming-here: "  <gray>» </gray><yellow>%sender%</yellow><gray> wants you → them</gray>  <click:run_command:'/tpaccept %sender%'><hover:show_text:'<green>Accept request</green>'><green>[✔]</green></hover></click> <click:run_command:'/tpdeny %sender%'><hover:show_text:'<red>Deny request</red>'><red>[✘]</red></hover></click>"
+
+# Outgoing request — %target% = target's name
+list-entry-outgoing: "  <gray>» </gray><gray>You → </gray><yellow>%target%</yellow>  <click:run_command:'/tpcancel'><hover:show_text:'<red>Cancel this request</red>'><red>[Cancel]</red></hover></click>"
+
+# ---------------------------------------------------------------------------
+# Costs
+# ---------------------------------------------------------------------------
+insufficient-hunger: "&cYou need at least &d%hunger% &chunger points to teleport!"
+insufficient-xp: "&cYou need at least &d%xp% &cexperience levels to teleport!"
+insufficient-currency: "&cYou need at least &d$%amount% &cto teleport!"
+
+# ---------------------------------------------------------------------------
+# Admin
+# ---------------------------------------------------------------------------
+config-reloading: "&eReloading ZenTPA configuration..."
+config-reloaded: "&aConfiguration reloaded successfully!"

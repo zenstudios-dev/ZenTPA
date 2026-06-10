@@ -1,0 +1,17 @@
+.gradle/
+/build/
+/bin/
+/out/
+target/
+*.class
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*.jar
+*.war
+*.ear
+.DS_Store
+Thumbs.db
