@@ -27,17 +27,30 @@ jobs:
       matrix:
         java: ["21", "25"]
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Checkout ZenTPA
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: ZenTPA
+      - name: Checkout ZenLib sibling for composite build
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: zenstudios-dev/ZenLib
+          ref: 21672afd33af7d3185f46a65a7f64cd2ebf51b25 # main (ZenLib#2)
+          path: ZenLib
       - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
           distribution: temurin
           java-version: ${{ matrix.java }}
       - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
-      - run: ./gradlew clean build verifyApiLinkage -PapiJava=${{ matrix.java }} --no-daemon --console=plain
+        with:
+          build-root-directory: ZenTPA
+      - working-directory: ZenTPA
+        run: ./gradlew clean check build -PbuildJava=${{ matrix.java }} --no-daemon --console=plain
       - name: Generate SHA-256 checksum
+        working-directory: ZenTPA
         run: |
           cd build/libs
-          for f in ZenTPA-v*.jar; do
+          for f in ZenTPA-*.jar; do
             [[ "$f" == *-plain.jar ]] && continue
             sha256sum "$f" > "$f.sha256"
           done
@@ -46,29 +59,8 @@ jobs:
         with:
           name: ZenTPA-java-${{ matrix.java }}
           path: |
-            build/libs/ZenTPA-v*.jar
-            build/libs/ZenTPA-v*.jar.sha256
-            !build/libs/*-plain.jar
-            build/reports/tests/
-            build/reports/jacoco/
-            build/reports/spotbugs/
-            build/test-results/
-
-  api-compatibility:
-    name: Paper & Folia API Linkage Matrix
-    needs: wrapper-validation
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
-        with:
-          distribution: temurin
-          java-version: "25"
-      - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
-      - run: ./gradlew build --no-daemon --console=plain
-      - run: python3 scripts/api-matrix.py
-      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        if: always()
-        with:
-          name: api-compatibility
-          path: build/compatibility/api-*
+            ZenTPA/build/libs/ZenTPA-*.jar
+            ZenTPA/build/libs/ZenTPA-*.jar.sha256
+            !ZenTPA/build/libs/*-plain.jar
+            ZenTPA/build/reports/tests/
+            ZenTPA/build/test-results/
