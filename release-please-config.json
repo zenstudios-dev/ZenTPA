@@ -9,5 +9,6 @@
       "prerelease": true,
       "prerelease-type": "alpha"
     }
-  }
+  },
+  "draft": true
 }
