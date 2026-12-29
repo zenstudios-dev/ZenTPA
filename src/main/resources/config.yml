@@ -1,68 +1,71 @@
-# ZenTPA Main Configuration
-# Made by maybeizen
+# ZenTPA Configuration (Schema v2)
+config-version: 2
 
-# ---------------------------------------------------------------------------
-# Request Settings
-# ---------------------------------------------------------------------------
-request-timeout: 60 # seconds before a pending request automatically expires
-cooldown: 10 # seconds a player must wait between sending requests (0 = disabled)
-default-accepting: true # default toggle state for players who have never used /tptoggle
-allow-multiple-incoming: true # whether a player can receive requests from multiple senders at once
+# Request settings
+request-timeout: 60
+request-cooldown: 10
+teleport-cooldown: 0
+default-accepting: true
+allow-auto-accept: false
+allow-multiple-incoming: true
+max-incoming-requests: 10
+max-outgoing-requests: 3
 
-# ---------------------------------------------------------------------------
-# Warm-up (applied to the teleporting player after a request is accepted)
-# ---------------------------------------------------------------------------
-warmup-seconds: 3 # countdown in seconds before teleportation occurs (0 = instant)
-cancel-on-move: true # whether moving during the warm-up cancels the teleport
+# Warmup & cancellation
+warmup-seconds: 3
+cancel-on-move: true
+movement-tolerance: 0.35
+cancel-on-damage: true
+cancel-on-death: true
+action-bar-countdown: true
 
-# ---------------------------------------------------------------------------
-# Costs
-# Costs are charged to the teleporting player:
-#   - TPA -> the sender teleports, so the sender pays
-#   - TPAHERE -> the target teleports, so the target pays
-#
-# IMPORTANT: If currency-cost is greater than 0 but Vault is not detected,
-# ZenTPA will log a warning on startup and on /zentpa reload.
-# Paid teleports are blocked until a working economy provider is available.
-# On Folia, Vault and the economy provider must support region-thread calls.
-# ---------------------------------------------------------------------------
-hunger-cost: 0 # hunger points consumed (0-20, 0 = disabled)
-xp-cost: 0 # experience levels consumed (0 = disabled)
-currency-cost: 0 # money deducted — requires Vault + an economy plugin (0 = disabled)
-require-costs: false # if true, bypass permissions are ignored and costs are always enforced
+# World & destination safety
+allow-cross-world: true
+disabled-worlds: []
+safe-destination-check: true
+unsafe-blocks:
+  - LAVA
+  - FIRE
+  - SOUL_FIRE
+  - CACTUS
+  - MAGMA_BLOCK
+  - SWEET_BERRY_BUSH
+  - WITHER_ROSE
+  - POWDER_SNOW
+  - CAMPFIRE
+  - SOUL_CAMPFIRE
+  - POINTED_DRIPSTONE
 
-# ---------------------------------------------------------------------------
-# Post-teleport Effects
-# ---------------------------------------------------------------------------
-blindness-duration: 0 # seconds of blindness after teleport (0 = disabled)
-nausea-duration: 0 # seconds of nausea after teleport (0 = disabled)
-invulnerability-seconds: 2 # seconds of resistance after teleport (0 = disabled)
-fire-resistance-seconds: 0 # seconds of fire resistance after teleport (0 = disabled)
+# Costs & economy
+hunger-cost: 0
+xp-cost: 0
+currency-cost: 0.0
+economy-payer: TELEPORTER
+require-costs: false
+fail-closed-economy: true
+refund-on-failure: true
 
-# ---------------------------------------------------------------------------
-# Titles
-# ---------------------------------------------------------------------------
-enable-titles: true # show titles to the teleporting player during warm-up
-title-fade-in: 10 # ticks for title to fade in
-title-stay: 40 # ticks for title to stay on screen
-title-fade-out: 10 # ticks for title to fade out
+# Post-teleport effects
+blindness-duration: 0
+nausea-duration: 0
+invulnerability-seconds: 2
+fire-resistance-seconds: 0
 
-# ---------------------------------------------------------------------------
-# Sounds
-# Set a sound name to "" to disable that specific sound.
-# Existing uppercase names and namespaced keys (minecraft:entity.enderman.teleport) are accepted.
-# Full list: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
-# ---------------------------------------------------------------------------
+# Titles & sounds
+enable-titles: true
+title-fade-in: 10
+title-stay: 40
+title-fade-out: 10
+
 enable-sounds: true
 sounds:
-    request-sent: "BLOCK_NOTE_BLOCK_HAT" # played to sender when they send a request
-    request-received: "BLOCK_NOTE_BLOCK_PLING" # played to target when they receive a request
-    accepted: "ENTITY_PLAYER_LEVELUP" # played to both parties on accept
-    denied: "BLOCK_NOTE_BLOCK_BASS" # played to both parties on deny
-    cancelled: "BLOCK_NOTE_BLOCK_BASS" # played when a request is cancelled or times out
-    teleport: "ENTITY_ENDERMAN_TELEPORT" # played to teleporter on arrival
+  request-sent: "BLOCK_NOTE_BLOCK_HAT"
+  request-received: "BLOCK_NOTE_BLOCK_PLING"
+  accepted: "ENTITY_PLAYER_LEVELUP"
+  denied: "BLOCK_NOTE_BLOCK_BASS"
+  cancelled: "BLOCK_NOTE_BLOCK_BASS"
+  teleport: "ENTITY_ENDERMAN_TELEPORT"
 
-# ---------------------------------------------------------------------------
-# Advanced
-# ---------------------------------------------------------------------------
-debug: false # verbose console logging for every TPA event and state change
+# User interface & diagnostics
+enable-gui: true
+debug: false

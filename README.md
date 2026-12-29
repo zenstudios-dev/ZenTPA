@@ -5,101 +5,67 @@
 # ZenTPA
 
 [![Build](https://github.com/zenstudios-dev/ZenTPA/actions/workflows/build.yml/badge.svg)](https://github.com/zenstudios-dev/ZenTPA/actions/workflows/build.yml)
-[![Minecraft](https://img.shields.io/badge/Minecraft-1.21–26.3-brightgreen)](https://www.minecraft.net/)
-[![Paper](https://img.shields.io/badge/Platforms-Paper%20%7C%20Purpur%20%7C%20Folia-004F8C)](https://papermc.io/)
-[![Java](https://img.shields.io/badge/Java-21%2B-orange)](https://www.java.com/)
+[![Minecraft](https://img.shields.io/badge/Minecraft-1.21–26.4.1-brightgreen)](docs/COMPATIBILITY.md)
+[![Platforms](https://img.shields.io/badge/Platforms-Paper%20%7C%20Purpur%20%7C%20Folia-004F8C)](docs/COMPATIBILITY.md)
+[![Java](https://img.shields.io/badge/Java-21%2B-orange)](https://adoptium.net/)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-A native Paper plugin for **Paper, Purpur, and Folia**, supporting published server releases from **Minecraft 1.21 through 26.3**. Release: **v1.1.0-alpha.1+mc1.21-26.3**. Players send `/tpa` or `/tpahere` requests, the recipient gets clickable **[Accept]** and **[Deny]** buttons in chat, and the teleport fires after an optional warm-up countdown.
+A modern, Folia-safe teleportation request plugin for **Paper, Purpur, and Folia** (`1.21` – `26.4.1`), built on **[ZenLib](https://github.com/zenstudios-dev/ZenLib)**.
 
 </div>
 
 ---
 
-## Installation
+## Status
 
-**Server Java:** Java 21 for Minecraft 1.21.x; Java 25 for Minecraft 26.x. Use the Java version required by your server distribution.
+**Active rewrite (`2.0.0-alpha.1`)** — migrated to `com.zenstudios.zentpa` on top of ZenLib's shared scheduling, versioned YAML configuration, MiniMessage localization, lifecycle, cooldown, economy, and async teleportation services.
 
-1. Download the latest `ZenTPA-*.jar` from [Releases](https://github.com/zenstudios-dev/ZenTPA/releases) once published (or build from source below).
-2. Drop it in your `plugins/` folder and restart.
-3. Edit `plugins/ZenTPA/config.yml` and `messages.yml` to your liking.
-4. Run `/zentpa reload` to apply changes without a full restart.
+## Implemented Features
 
----
+- Bidirectional teleportation requests (`/tpa` and `/tpahere`) with clickable request-ID `[Accept]` and `[Deny]` chat actions.
+- Atomic single-execution request lifecycle (`PENDING`, `ACCEPTED`, `DENIED`, `CANCELLED`, `EXPIRED`, `COMPLETED`, `FAILED`) preventing duplicate acceptance or double charges.
+- Configurable outgoing/incoming request limits, duplicate prevention, request expiration, and separate request/teleport cooldowns.
+- Warmup countdowns with configurable movement tolerance, damage/death/disconnect cancellation, optional action bars, titles, and sounds.
+- Destination safety validation on the destination's owning region thread and cross-world/world-list controls.
+- Persistent player preferences (SQLite v2 with automated v1 migration): toggle incoming requests, personal ignore lists (`/tpignore`, `/tpunignore`), and optional opt-in auto-accept (`/tpauto`).
+- Optional inventory request GUI (`/tparequests`) and fail-closed Vault economy integration with automatic refund on teleport failure.
+- Granular permissions, PlaceholderAPI placeholders (`%zentpa_requests_pending%`, `%zentpa_cooldown_remaining%`, `%zentpa_requests_enabled%`), and a documented Java Developer API (`com.zenstudios.zentpa.api.ZenTpaApi`).
 
-## Commands
+## Requirements & Installation
 
-| Command | Description |
-|---|---|
-| `/tpa <player>` | Request to teleport yourself to `<player>`. |
-| `/tpahere <player>` | Request that `<player>` teleports to you. |
-| `/tpaccept [player]` | Accept a pending request. |
-| `/tpdeny [player]` | Deny a pending request. |
-| `/tpcancel` | Cancel your outgoing request. |
-| `/tptoggle` | Toggle whether you accept incoming requests. |
-| `/tplist` | List all pending requests with action buttons. |
-| `/zentpa reload` | Reload `config.yml` and `messages.yml`. |
+- **Platform:** Paper, Purpur, or Folia (`1.21` – `26.4.1`; Spigot/Bukkit unsupported).
+- **Java:** Java 21 for Minecraft `1.21.x`; Java 25 for Minecraft `26.x`.
+- **Required Dependency:** **[ZenLib](https://github.com/zenstudios-dev/ZenLib)** (installed alongside `ZenTPA-*.jar` in `plugins/` — never shaded).
+- **Optional Integrations:** Vault (for currency costs), PlaceholderAPI.
 
----
+1. Place `ZenLib-*.jar` and `ZenTPA-*.jar` into your server's `plugins/` directory and restart.
+2. Edit `plugins/ZenTPA/config.yml` and `plugins/ZenTPA/messages/en_US.yml`.
+3. Run `/zentpa reload` to apply changes transactionally without restarting.
 
-## Permissions
+Upgrading from ZenTPA v1? See [Migration Guide](docs/MIGRATION.md) — `config.yml` and `data.db` migrate automatically with `.v1.bak` backups.
 
-| Permission | Default | Description |
-|---|---|---|
-| `zentpa.use` | everyone | Access to all player-facing TPA commands. |
-| `zentpa.admin` | op | Use `/zentpa reload`. |
-| `zentpa.bypass.cooldown` | op | Skip cooldown. |
-| `zentpa.bypass.cost` | op | Skip costs. |
+## Documentation
 
----
+- [Architecture](docs/ARCHITECTURE.md)
+- [Commands & Permissions](docs/COMMANDS_AND_PERMISSIONS.md)
+- [Configuration Reference](docs/CONFIGURATION.md)
+- [Migration Guide (v1 -> v2)](docs/MIGRATION.md)
+- [Developer API](docs/DEVELOPER_API.md)
+- [Compatibility Matrix](docs/COMPATIBILITY.md)
 
-## Configuration
+## Building from Source
 
-All settings live in `plugins/ZenTPA/config.yml` with inline comments. Key areas:
-
-- **Requests** — timeout, cooldown, default accept state, allow multiple incoming
-- **Warm-up** — delay in seconds (0 for instant), cancel-on-move
-- **Costs** — hunger, XP, or Vault money (charged to the teleporting player)
-- **Effects** — post-teleport blindness, nausea, invulnerability, fire resistance
-- **Sounds & titles** — six individually configurable sounds, title fade timings
-
-Edit `messages.yml` to customize all chat messages, including the clickable accept/deny buttons (pure MiniMessage — no Java changes needed). Both MiniMessage (`<red>…</red>`) and legacy (`&c`) formats are supported.
-
----
-
-## Optional Dependencies
-
-- **Vault** (or a compatible Vault implementation such as VaultUnlocked) and an economy provider — required when using `currency-cost`. If a currency cost is configured without a working provider, paid teleports are blocked with an explanatory message.
-- **PlaceholderAPI** — enables `%zentpa_accepting%`, `%zentpa_incoming_count%`, `%zentpa_outgoing_count%`, and `%zentpa_cooldown%`
-
----
-
-On Folia, optional dependencies and the economy provider must also support Folia and calls from player region threads. A plugin declaring Folia support cannot make an incompatible dependency safe. Currency withdrawal failures after arrival are reported to the player and server log; hunger and XP are not deducted when withdrawal fails.
-
-Accepting an unaffordable request leaves it pending so it can be retried before expiry. Warm-ups recheck costs before teleporting; successful teleports charge once using the cost and provider captured before departure. An in-flight asynchronous teleport keeps its reservation until completion. Quitting or shutdown retires the operation and suppresses late callbacks.
-
-ZenTPA uses **`paper-plugin.yml`** and Paper’s plugin loader. Spigot and Bukkit server distributions are unsupported. Keep the same plugin name and data directory when upgrading; configuration files and the SQLite schema remain compatible.
-
-## Building
+ZenTPA uses a Gradle composite build against a sibling `../ZenLib` checkout:
 
 ```bash
+git clone https://github.com/zenstudios-dev/ZenLib.git
 git clone https://github.com/zenstudios-dev/ZenTPA.git
 cd ZenTPA
-./gradlew clean build verifyApiLinkage
+./gradlew clean check build --no-daemon
 ```
 
-The wrapper supports Java 21 and Java 25. The release compiles against Paper 1.21 and targets Java 21 bytecode; server runtimes still need the Java version above.
+Distributable JAR: `build/libs/ZenTPA-2.0.0-alpha.1.jar` (bundles only SQLite JDBC; ZenLib and Paper API are never shaded).
 
-Output: `build/libs/ZenTPA-v1.1.0-alpha.1+mc1.21-26.3.jar`. The `-plain.jar` is a development artifact and does not bundle SQLite.
+## License
 
-`check` enforces Spotless formatting, compiler lint, SpotBugs analysis, domain coverage thresholds, and artifact validation in addition to running the regression suite. `verifyApiLinkage` checks the built JAR’s actual API member references. CI builds and runs tests on Java 21 and 25.
-
-Developer commands: `./gradlew spotlessApply` formats Java and Gradle files; `./gradlew spotlessCheck` checks without rewriting; `./gradlew benchmark` runs the separate JMH suite. Normal builds require Java/Gradle only; Node.js is used solely by the optional gameplay test clients.
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) and [ARCHITECTURE.md](ARCHITECTURE.md) for development and threading contracts.
-
-See [COMPATIBILITY.md](COMPATIBILITY.md) for the tested version matrix and reproducible server/client checks. Future releases beyond 26.3 are unverified.
-
----
-
-**Author:** [maybeizen](https://maybeizen.space) · [MIT License](LICENSE) · Companion plugin: [ZenRTP](https://github.com/zenstudios-dev/ZenRTP)
+[MIT License](LICENSE) · Part of [Zen Studios](https://github.com/zenstudios-dev)

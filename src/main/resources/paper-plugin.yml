@@ -1,32 +1,95 @@
 name: ZenTPA
-version: v1.1.0-alpha.1+mc1.21-26.3
-main: me.maybeizen.zentpa.ZenTPA
+version: "${version}"
+main: com.zenstudios.zentpa.ZenTpaPlugin
 api-version: "1.21"
 folia-supported: true
-description: A simple, interactive teleport-request (TPA) plugin for Paper, Purpur, and Folia servers
-authors: ["maybeizen"]
-website: https://maybeizen.space
+description: Modern, configurable teleportation request plugin for Paper, Purpur, and Folia servers
+authors:
+  - Zen Studios
+  - maybeizen
 dependencies:
-    server:
-        Vault:
-            load: BEFORE
-            required: false
-            join-classpath: true
-        PlaceholderAPI:
-            load: BEFORE
-            required: false
-            join-classpath: true
+  server:
+    ZenLib:
+      load: BEFORE
+      required: true
+      join-classpath: true
+    PlaceholderAPI:
+      load: BEFORE
+      required: false
+      join-classpath: true
+    WorldGuard:
+      load: BEFORE
+      required: false
+      join-classpath: true
 
 permissions:
-    zentpa.use:
-        description: Allows using /tpa, /tpahere, /tpaccept, /tpdeny, /tptoggle, /tpcancel, /tplist
-        default: true
-    zentpa.admin:
-        description: Allows using /zentpa reload
-        default: op
-    zentpa.bypass.cooldown:
-        description: Bypass the TPA request cooldown
-        default: op
-    zentpa.bypass.cost:
-        description: Bypass TPA costs (hunger, XP, money) unless require-costs is true
-        default: op
+  zentpa.use:
+    description: Base access to player teleport request commands
+    default: true
+    children:
+      zentpa.tpa: true
+      zentpa.tpahere: true
+      zentpa.accept: true
+      zentpa.deny: true
+      zentpa.cancel: true
+      zentpa.toggle: true
+      zentpa.requests: true
+      zentpa.ignore: true
+  zentpa.tpa:
+    description: Allows using /tpa
+    default: true
+  zentpa.tpahere:
+    description: Allows using /tpahere
+    default: true
+  zentpa.accept:
+    description: Allows using /tpaccept
+    default: true
+  zentpa.deny:
+    description: Allows using /tpdeny
+    default: true
+  zentpa.cancel:
+    description: Allows using /tpcancel
+    default: true
+  zentpa.toggle:
+    description: Allows using /tpatoggle and /tptoggle
+    default: true
+  zentpa.requests:
+    description: Allows using /tparequests and /tplist
+    default: true
+  zentpa.ignore:
+    description: Allows using /tpignore and /tpunignore
+    default: true
+  zentpa.auto:
+    description: Allows opting into automatic request acceptance via /tpauto
+    default: op
+  zentpa.bypass.cooldown:
+    description: Bypass request and teleport cooldowns
+    default: op
+  zentpa.bypass.warmup:
+    description: Bypass teleport warmups
+    default: op
+  zentpa.bypass.cost:
+    description: Bypass hunger, XP, and economy costs unless require-costs is true
+    default: op
+  zentpa.bypass.world:
+    description: Bypass disabled-world and cross-world restrictions
+    default: op
+  zentpa.bypass.requestlimit:
+    description: Bypass incoming/outgoing request limits
+    default: op
+  zentpa.admin:
+    description: Full ZenTPA administrative access
+    default: op
+    children:
+      zentpa.admin.reload: true
+      zentpa.admin.debug: true
+      zentpa.admin.version: true
+  zentpa.admin.reload:
+    description: Allows reloading ZenTPA configuration and messages
+    default: op
+  zentpa.admin.debug:
+    description: Allows toggling or viewing ZenTPA debug diagnostics
+    default: op
+  zentpa.admin.version:
+    description: Allows viewing ZenTPA version information
+    default: op
