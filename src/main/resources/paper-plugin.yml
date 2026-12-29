@@ -1,0 +1,32 @@
+name: ZenTPA
+version: v1.1.0-alpha.1+mc1.21-26.3
+main: me.maybeizen.zentpa.ZenTPA
+api-version: "1.21"
+folia-supported: true
+description: A simple, interactive teleport-request (TPA) plugin for Paper, Purpur, and Folia servers
+authors: ["maybeizen"]
+website: https://maybeizen.space
+dependencies:
+    server:
+        Vault:
+            load: BEFORE
+            required: false
+            join-classpath: true
+        PlaceholderAPI:
+            load: BEFORE
+            required: false
+            join-classpath: true
+
+permissions:
+    zentpa.use:
+        description: Allows using /tpa, /tpahere, /tpaccept, /tpdeny, /tptoggle, /tpcancel, /tplist
+        default: true
+    zentpa.admin:
+        description: Allows using /zentpa reload
+        default: op
+    zentpa.bypass.cooldown:
+        description: Bypass the TPA request cooldown
+        default: op
+    zentpa.bypass.cost:
+        description: Bypass TPA costs (hunger, XP, money) unless require-costs is true
+        default: op

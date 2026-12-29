@@ -160,3 +160,11 @@ insufficient-currency: "&cYou need at least &d$%amount% &cto teleport!"
 # ---------------------------------------------------------------------------
 config-reloading: "&eReloading ZenTPA configuration..."
 config-reloaded: "&aConfiguration reloaded successfully!"
+
+# Compatibility and operation failures
+teleport-failed: "&cTeleport failed or was cancelled by the server. You were not charged."
+teleport-already-pending: "&cThat player already has a teleport in progress."
+teleport-cost-failed: "&cTeleport cancelled because the teleporting player could not pay the cost."
+economy-unavailable: "&cCurrency payments are unavailable. Please contact an administrator."
+payment-failed: "&cYou arrived, but payment failed. Please contact an administrator."
+config-reload-failed: "&cConfiguration reload failed. Check the server log."

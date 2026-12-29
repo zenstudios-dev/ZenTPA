@@ -1,0 +1,910 @@
+{
+  "release": "v1.1.0-alpha.1+mc1.21-26.3",
+  "verified_on": "2026-10-24",
+  "artifact": "build/libs/ZenTPA-v1.1.0-alpha.1+mc1.21-26.3.jar",
+  "artifact_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+  "plugin_classes_sha256": "37a14dc3c2412bd7de685eed0e1e8962430b750236b806c7ef4f5a5122dd8c75",
+  "artifact_validation": {
+    "descriptor": "paper-plugin.yml",
+    "legacy_descriptor_present": false,
+    "plugin_bytecode_major": 65,
+    "sqlite_bundled": true
+  },
+  "domain_coverage": {
+    "branch": {
+      "covered": 91,
+      "missed": 3
+    },
+    "line": {
+      "covered": 129,
+      "missed": 0
+    }
+  },
+  "regression_tests": {
+    "tests": 37,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "startup": [
+    {
+      "platform": "paper",
+      "minecraft": "1.21",
+      "status": "passed",
+      "build": "130",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/paper-1.21/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "paper",
+      "minecraft": "1.21.1",
+      "status": "passed",
+      "build": "133",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/paper-1.21.1/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "paper",
+      "minecraft": "1.21.3",
+      "status": "passed",
+      "build": "83",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/paper-1.21.3/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "paper",
+      "minecraft": "1.21.4",
+      "status": "passed",
+      "build": "232",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/paper-1.21.4/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "paper",
+      "minecraft": "1.21.5",
+      "status": "passed",
+      "build": "114",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/paper-1.21.5/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "paper",
+      "minecraft": "1.21.6",
+      "status": "passed",
+      "build": "48",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/paper-1.21.6/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "paper",
+      "minecraft": "1.21.7",
+      "status": "passed",
+      "build": "32",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/paper-1.21.7/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "paper",
+      "minecraft": "1.21.8",
+      "status": "passed",
+      "build": "60",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/paper-1.21.8/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "paper",
+      "minecraft": "1.21.9",
+      "status": "passed",
+      "build": "59",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/paper-1.21.9/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "paper",
+      "minecraft": "1.21.10",
+      "status": "passed",
+      "build": "130",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/paper-1.21.10/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "paper",
+      "minecraft": "1.21.11",
+      "status": "passed",
+      "build": "132",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/paper-1.21.11/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "paper",
+      "minecraft": "26.1.1",
+      "status": "passed",
+      "build": "29",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/paper-26.1.1/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "paper",
+      "minecraft": "26.1.2",
+      "status": "passed",
+      "build": "74",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/paper-26.1.2/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "paper",
+      "minecraft": "26.2",
+      "status": "passed",
+      "build": "134",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/paper-26.2/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "paper",
+      "minecraft": "26.3",
+      "status": "passed",
+      "build": "222",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/paper-26.3/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "folia",
+      "minecraft": "1.21",
+      "status": "unavailable"
+    },
+    {
+      "platform": "folia",
+      "minecraft": "1.21.1",
+      "status": "unavailable"
+    },
+    {
+      "platform": "folia",
+      "minecraft": "1.21.3",
+      "status": "unavailable"
+    },
+    {
+      "platform": "folia",
+      "minecraft": "1.21.4",
+      "status": "passed",
+      "build": "6",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/folia-1.21.4/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "folia",
+      "minecraft": "1.21.5",
+      "status": "passed",
+      "build": "12",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/folia-1.21.5/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "folia",
+      "minecraft": "1.21.6",
+      "status": "passed",
+      "build": "6",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/folia-1.21.6/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "folia",
+      "minecraft": "1.21.7",
+      "status": "unavailable"
+    },
+    {
+      "platform": "folia",
+      "minecraft": "1.21.8",
+      "status": "passed",
+      "build": "6",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/folia-1.21.8/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "folia",
+      "minecraft": "1.21.9",
+      "status": "unavailable"
+    },
+    {
+      "platform": "folia",
+      "minecraft": "1.21.10",
+      "status": "unavailable"
+    },
+    {
+      "platform": "folia",
+      "minecraft": "1.21.11",
+      "status": "passed",
+      "build": "14",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/folia-1.21.11/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "folia",
+      "minecraft": "26.1.1",
+      "status": "unavailable"
+    },
+    {
+      "platform": "folia",
+      "minecraft": "26.1.2",
+      "status": "passed",
+      "build": "8",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/folia-26.1.2/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "folia",
+      "minecraft": "26.2",
+      "status": "passed",
+      "build": "7",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/folia-26.2/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "folia",
+      "minecraft": "26.3",
+      "status": "passed",
+      "build": "5",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/folia-26.3/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "purpur",
+      "minecraft": "1.21",
+      "status": "passed",
+      "build": "2284",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/purpur-1.21/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "purpur",
+      "minecraft": "1.21.1",
+      "status": "passed",
+      "build": "2329",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/purpur-1.21.1/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "purpur",
+      "minecraft": "1.21.3",
+      "status": "passed",
+      "build": "2358",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/purpur-1.21.3/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "purpur",
+      "minecraft": "1.21.4",
+      "status": "passed",
+      "build": "2416",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/purpur-1.21.4/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "purpur",
+      "minecraft": "1.21.5",
+      "status": "passed",
+      "build": "2450",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/purpur-1.21.5/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "purpur",
+      "minecraft": "1.21.6",
+      "status": "passed",
+      "build": "2465",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/purpur-1.21.6/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "purpur",
+      "minecraft": "1.21.7",
+      "status": "passed",
+      "build": "2477",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/purpur-1.21.7/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "purpur",
+      "minecraft": "1.21.8",
+      "status": "passed",
+      "build": "2497",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/purpur-1.21.8/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "purpur",
+      "minecraft": "1.21.9",
+      "status": "passed",
+      "build": "2505",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/purpur-1.21.9/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "purpur",
+      "minecraft": "1.21.10",
+      "status": "passed",
+      "build": "2535",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/purpur-1.21.10/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "purpur",
+      "minecraft": "1.21.11",
+      "status": "passed",
+      "build": "2568",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/purpur-1.21.11/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "purpur",
+      "minecraft": "26.1.1",
+      "status": "unavailable"
+    },
+    {
+      "platform": "purpur",
+      "minecraft": "26.1.2",
+      "status": "passed",
+      "build": "2592",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/purpur-26.1.2/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "purpur",
+      "minecraft": "26.2",
+      "status": "passed",
+      "build": "2633",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/purpur-26.2/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "platform": "purpur",
+      "minecraft": "26.3",
+      "status": "passed",
+      "build": "2654",
+      "enabled": true,
+      "ready": true,
+      "reload": true,
+      "exit_code": 0,
+      "errors": [],
+      "log": "build/compatibility/purpur-26.3/console.log",
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "class_fingerprint_matches_release": true
+    }
+  ],
+  "api_linkage": [
+    {
+      "platform": "paper",
+      "minecraft": "1.21",
+      "api": "1.21-R0.1-SNAPSHOT",
+      "status": "passed",
+      "log": "build/compatibility/api-paper-1.21.log"
+    },
+    {
+      "platform": "paper",
+      "minecraft": "1.21.1",
+      "api": "1.21.1-R0.1-SNAPSHOT",
+      "status": "passed",
+      "log": "build/compatibility/api-paper-1.21.1.log"
+    },
+    {
+      "platform": "paper",
+      "minecraft": "1.21.3",
+      "api": "1.21.3-R0.1-SNAPSHOT",
+      "status": "passed",
+      "log": "build/compatibility/api-paper-1.21.3.log"
+    },
+    {
+      "platform": "paper",
+      "minecraft": "1.21.4",
+      "api": "1.21.4-R0.1-SNAPSHOT",
+      "status": "passed",
+      "log": "build/compatibility/api-paper-1.21.4.log"
+    },
+    {
+      "platform": "paper",
+      "minecraft": "1.21.5",
+      "api": "1.21.5-R0.1-SNAPSHOT",
+      "status": "passed",
+      "log": "build/compatibility/api-paper-1.21.5.log"
+    },
+    {
+      "platform": "paper",
+      "minecraft": "1.21.6",
+      "api": "1.21.6-R0.1-SNAPSHOT",
+      "status": "passed",
+      "log": "build/compatibility/api-paper-1.21.6.log"
+    },
+    {
+      "platform": "paper",
+      "minecraft": "1.21.7",
+      "api": "1.21.7-R0.1-SNAPSHOT",
+      "status": "passed",
+      "log": "build/compatibility/api-paper-1.21.7.log"
+    },
+    {
+      "platform": "paper",
+      "minecraft": "1.21.8",
+      "api": "1.21.8-R0.1-SNAPSHOT",
+      "status": "passed",
+      "log": "build/compatibility/api-paper-1.21.8.log"
+    },
+    {
+      "platform": "paper",
+      "minecraft": "1.21.9",
+      "api": "1.21.9-R0.1-SNAPSHOT",
+      "status": "passed",
+      "log": "build/compatibility/api-paper-1.21.9.log"
+    },
+    {
+      "platform": "paper",
+      "minecraft": "1.21.10",
+      "api": "1.21.10-R0.1-SNAPSHOT",
+      "status": "passed",
+      "log": "build/compatibility/api-paper-1.21.10.log"
+    },
+    {
+      "platform": "paper",
+      "minecraft": "1.21.11",
+      "api": "1.21.11-R0.1-SNAPSHOT",
+      "status": "passed",
+      "log": "build/compatibility/api-paper-1.21.11.log"
+    },
+    {
+      "platform": "paper",
+      "minecraft": "26.1.1",
+      "api": "26.1.1.build.+",
+      "status": "passed",
+      "log": "build/compatibility/api-paper-26.1.1.log"
+    },
+    {
+      "platform": "paper",
+      "minecraft": "26.1.2",
+      "api": "26.1.2.build.+",
+      "status": "passed",
+      "log": "build/compatibility/api-paper-26.1.2.log"
+    },
+    {
+      "platform": "paper",
+      "minecraft": "26.2",
+      "api": "26.2.build.+",
+      "status": "passed",
+      "log": "build/compatibility/api-paper-26.2.log"
+    },
+    {
+      "platform": "paper",
+      "minecraft": "26.3",
+      "api": "26.3.build.+",
+      "status": "passed",
+      "log": "build/compatibility/api-paper-26.3.log"
+    },
+    {
+      "platform": "folia",
+      "minecraft": "1.21.4",
+      "api": "1.21.4-R0.1-SNAPSHOT",
+      "status": "passed",
+      "log": "build/compatibility/api-folia-1.21.4.log"
+    },
+    {
+      "platform": "folia",
+      "minecraft": "1.21.5",
+      "api": "1.21.5-R0.1-SNAPSHOT",
+      "status": "passed",
+      "log": "build/compatibility/api-folia-1.21.5.log"
+    },
+    {
+      "platform": "folia",
+      "minecraft": "1.21.6",
+      "api": "1.21.6-R0.1-SNAPSHOT",
+      "status": "passed",
+      "log": "build/compatibility/api-folia-1.21.6.log"
+    },
+    {
+      "platform": "folia",
+      "minecraft": "1.21.8",
+      "api": "1.21.8-R0.1-SNAPSHOT",
+      "status": "passed",
+      "log": "build/compatibility/api-folia-1.21.8.log"
+    },
+    {
+      "platform": "folia",
+      "minecraft": "1.21.11",
+      "api": "1.21.11-R0.1-SNAPSHOT",
+      "status": "passed",
+      "log": "build/compatibility/api-folia-1.21.11.log"
+    },
+    {
+      "platform": "folia",
+      "minecraft": "26.1.2",
+      "api": "26.1.2.build.+",
+      "status": "passed",
+      "log": "build/compatibility/api-folia-26.1.2.log"
+    },
+    {
+      "platform": "folia",
+      "minecraft": "26.2",
+      "api": "26.2.build.+",
+      "status": "passed",
+      "log": "build/compatibility/api-folia-26.2.log"
+    },
+    {
+      "platform": "folia",
+      "minecraft": "26.3",
+      "api": "26.3.build.+",
+      "status": "passed",
+      "log": "build/compatibility/api-folia-26.3.log"
+    }
+  ],
+  "gameplay": [
+    {
+      "status": "passed",
+      "scenarios": [
+        "cross-region TPA",
+        "TPAHERE",
+        "hunger charge",
+        "clickable actions",
+        "deny",
+        "cancel",
+        "expiry",
+        "toggle",
+        "movement cancellation",
+        "cross-world teleport",
+        "disconnect cleanup"
+      ],
+      "platform": "folia",
+      "minecraft": "1.21.4",
+      "client_version": "1.21.4",
+      "translation": false,
+      "integrations": false,
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "server_log": "build/compatibility/folia-1.21.4/two-player-console.log",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "status": "passed",
+      "scenarios": [
+        "cross-region TPA",
+        "TPAHERE",
+        "hunger charge",
+        "clickable actions",
+        "deny",
+        "cancel",
+        "expiry",
+        "toggle",
+        "movement cancellation",
+        "cross-world teleport",
+        "disconnect cleanup",
+        "PlaceholderAPI live values",
+        "Vault currency charge exactly once"
+      ],
+      "platform": "folia",
+      "minecraft": "26.3",
+      "client_version": "26.1",
+      "translation": true,
+      "integrations": true,
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "server_log": "build/compatibility/folia-26.3/two-player-console.log",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "status": "passed",
+      "scenarios": [
+        "cross-region TPA",
+        "TPAHERE",
+        "hunger charge",
+        "clickable actions",
+        "deny",
+        "cancel",
+        "expiry",
+        "toggle",
+        "movement cancellation",
+        "cross-world teleport",
+        "disconnect cleanup"
+      ],
+      "platform": "paper",
+      "minecraft": "1.21",
+      "client_version": "1.21.1",
+      "translation": false,
+      "integrations": false,
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "server_log": "build/compatibility/paper-1.21/two-player-console.log",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "status": "passed",
+      "scenarios": [
+        "cross-region TPA",
+        "TPAHERE",
+        "hunger charge",
+        "clickable actions",
+        "deny",
+        "cancel",
+        "expiry",
+        "toggle",
+        "movement cancellation",
+        "cross-world teleport",
+        "disconnect cleanup",
+        "PlaceholderAPI live values",
+        "Vault currency charge exactly once"
+      ],
+      "platform": "paper",
+      "minecraft": "26.3",
+      "client_version": "26.1",
+      "translation": true,
+      "integrations": true,
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "server_log": "build/compatibility/paper-26.3/two-player-console.log",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "status": "passed",
+      "scenarios": [
+        "cross-region TPA",
+        "TPAHERE",
+        "hunger charge",
+        "clickable actions",
+        "deny",
+        "cancel",
+        "expiry",
+        "toggle",
+        "movement cancellation",
+        "cross-world teleport",
+        "disconnect cleanup"
+      ],
+      "platform": "purpur",
+      "minecraft": "1.21",
+      "client_version": "1.21.1",
+      "translation": false,
+      "integrations": false,
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "server_log": "build/compatibility/purpur-1.21/two-player-console.log",
+      "class_fingerprint_matches_release": true
+    },
+    {
+      "status": "passed",
+      "scenarios": [
+        "cross-region TPA",
+        "TPAHERE",
+        "hunger charge",
+        "clickable actions",
+        "deny",
+        "cancel",
+        "expiry",
+        "toggle",
+        "movement cancellation",
+        "cross-world teleport",
+        "disconnect cleanup",
+        "PlaceholderAPI live values",
+        "Vault currency charge exactly once"
+      ],
+      "platform": "purpur",
+      "minecraft": "26.3",
+      "client_version": "26.1",
+      "translation": true,
+      "integrations": true,
+      "plugin_sha256": "cdd251cf31f7e6384410649162eb125a7b719beef0fe2e92b1cfa825924d9a22",
+      "server_log": "build/compatibility/purpur-26.3/two-player-console.log",
+      "class_fingerprint_matches_release": true
+    }
+  ],
+  "limitations": [
+    "26.3 gameplay used a 26.1 protocol client with ViaVersion/ViaBackwards 5.12.1; native 26.3 clients were not available in the test library.",
+    "Optional integration gameplay used PlaceholderAPI 2.12.3, VaultUnlocked 2.20.1, and the test-only economy provider; other providers need their own Folia compatibility.",
+    "Server and gameplay runs validate the migrated Paper-plugin artifact; optional integrations are exercised on the 26.3 endpoints.",
+    "No platform builds exist for the combinations marked unavailable. Releases after 26.3 are unverified."
+  ]
+}

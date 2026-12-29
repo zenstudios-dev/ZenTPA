@@ -23,7 +23,8 @@ cancel-on-move: true # whether moving during the warm-up cancels the teleport
 #
 # IMPORTANT: If currency-cost is greater than 0 but Vault is not detected,
 # ZenTPA will log a warning on startup and on /zentpa reload.
-# Players will NOT be charged money in that case, but the teleport will proceed.
+# Paid teleports are blocked until a working economy provider is available.
+# On Folia, Vault and the economy provider must support region-thread calls.
 # ---------------------------------------------------------------------------
 hunger-cost: 0 # hunger points consumed (0-20, 0 = disabled)
 xp-cost: 0 # experience levels consumed (0 = disabled)
@@ -49,6 +50,7 @@ title-fade-out: 10 # ticks for title to fade out
 # ---------------------------------------------------------------------------
 # Sounds
 # Set a sound name to "" to disable that specific sound.
+# Existing uppercase names and namespaced keys (minecraft:entity.enderman.teleport) are accepted.
 # Full list: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
 # ---------------------------------------------------------------------------
 enable-sounds: true

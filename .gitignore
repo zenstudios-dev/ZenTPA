@@ -15,3 +15,7 @@ target/
 *.ear
 .DS_Store
 Thumbs.db
+
+# The wrapper bootstrap is required for builds from a fresh checkout.
+!gradle/wrapper/gradle-wrapper.jar
+__pycache__/

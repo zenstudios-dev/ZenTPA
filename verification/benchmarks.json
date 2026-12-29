@@ -1,0 +1,1084 @@
+[
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "me.maybeizen.zentpa.RequestStoreBenchmark.indexedExpiryNoDueRequests",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+        "jvmArgs" : [
+            "-XX:ThreadPriorityPolicy=1",
+            "-XX:+UnlockExperimentalVMOptions",
+            "-XX:+EnableJVMCIProduct",
+            "-XX:-UnlockExperimentalVMOptions",
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.2+13-jvmci-23.1-b30",
+        "warmupIterations" : 2,
+        "warmupTime" : "300 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "300 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "size" : "100"
+        },
+        "primaryMetric" : {
+            "score" : 5.923584736324628,
+            "scoreError" : 0.872252741599224,
+            "scoreConfidence" : [
+                5.051331994725404,
+                6.795837477923852
+            ],
+            "scorePercentiles" : {
+                "0.0" : 5.869789610073204,
+                "50.0" : 5.939736783555671,
+                "90.0" : 5.96122781534501,
+                "95.0" : 5.96122781534501,
+                "99.0" : 5.96122781534501,
+                "99.9" : 5.96122781534501,
+                "99.99" : 5.96122781534501,
+                "99.999" : 5.96122781534501,
+                "99.9999" : 5.96122781534501,
+                "100.0" : 5.96122781534501
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    5.869789610073204,
+                    5.939736783555671,
+                    5.96122781534501
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "me.maybeizen.zentpa.RequestStoreBenchmark.indexedExpiryNoDueRequests",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+        "jvmArgs" : [
+            "-XX:ThreadPriorityPolicy=1",
+            "-XX:+UnlockExperimentalVMOptions",
+            "-XX:+EnableJVMCIProduct",
+            "-XX:-UnlockExperimentalVMOptions",
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.2+13-jvmci-23.1-b30",
+        "warmupIterations" : 2,
+        "warmupTime" : "300 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "300 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "size" : "1000"
+        },
+        "primaryMetric" : {
+            "score" : 12.978362338902135,
+            "scoreError" : 4.50635162857818,
+            "scoreConfidence" : [
+                8.472010710323955,
+                17.484713967480317
+            ],
+            "scorePercentiles" : {
+                "0.0" : 12.829347115616857,
+                "50.0" : 12.842254265370778,
+                "90.0" : 13.263485635718771,
+                "95.0" : 13.263485635718771,
+                "99.0" : 13.263485635718771,
+                "99.9" : 13.263485635718771,
+                "99.99" : 13.263485635718771,
+                "99.999" : 13.263485635718771,
+                "99.9999" : 13.263485635718771,
+                "100.0" : 13.263485635718771
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    12.842254265370778,
+                    12.829347115616857,
+                    13.263485635718771
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "me.maybeizen.zentpa.RequestStoreBenchmark.indexedExpiryNoDueRequests",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+        "jvmArgs" : [
+            "-XX:ThreadPriorityPolicy=1",
+            "-XX:+UnlockExperimentalVMOptions",
+            "-XX:+EnableJVMCIProduct",
+            "-XX:-UnlockExperimentalVMOptions",
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.2+13-jvmci-23.1-b30",
+        "warmupIterations" : 2,
+        "warmupTime" : "300 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "300 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "size" : "10000"
+        },
+        "primaryMetric" : {
+            "score" : 13.177039244391738,
+            "scoreError" : 1.6362746326733897,
+            "scoreConfidence" : [
+                11.540764611718348,
+                14.813313877065127
+            ],
+            "scorePercentiles" : {
+                "0.0" : 13.074923601096206,
+                "50.0" : 13.213145647148675,
+                "90.0" : 13.243048484930334,
+                "95.0" : 13.243048484930334,
+                "99.0" : 13.243048484930334,
+                "99.9" : 13.243048484930334,
+                "99.99" : 13.243048484930334,
+                "99.999" : 13.243048484930334,
+                "99.9999" : 13.243048484930334,
+                "100.0" : 13.243048484930334
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    13.243048484930334,
+                    13.074923601096206,
+                    13.213145647148675
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "me.maybeizen.zentpa.RequestStoreBenchmark.indexedIncomingCount",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+        "jvmArgs" : [
+            "-XX:ThreadPriorityPolicy=1",
+            "-XX:+UnlockExperimentalVMOptions",
+            "-XX:+EnableJVMCIProduct",
+            "-XX:-UnlockExperimentalVMOptions",
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.2+13-jvmci-23.1-b30",
+        "warmupIterations" : 2,
+        "warmupTime" : "300 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "300 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "size" : "100"
+        },
+        "primaryMetric" : {
+            "score" : 4.296324662461928,
+            "scoreError" : 0.5258903871865751,
+            "scoreConfidence" : [
+                3.770434275275353,
+                4.822215049648503
+            ],
+            "scorePercentiles" : {
+                "0.0" : 4.2660735159201,
+                "50.0" : 4.299426119038791,
+                "90.0" : 4.323474352426896,
+                "95.0" : 4.323474352426896,
+                "99.0" : 4.323474352426896,
+                "99.9" : 4.323474352426896,
+                "99.99" : 4.323474352426896,
+                "99.999" : 4.323474352426896,
+                "99.9999" : 4.323474352426896,
+                "100.0" : 4.323474352426896
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    4.2660735159201,
+                    4.299426119038791,
+                    4.323474352426896
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "me.maybeizen.zentpa.RequestStoreBenchmark.indexedIncomingCount",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+        "jvmArgs" : [
+            "-XX:ThreadPriorityPolicy=1",
+            "-XX:+UnlockExperimentalVMOptions",
+            "-XX:+EnableJVMCIProduct",
+            "-XX:-UnlockExperimentalVMOptions",
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.2+13-jvmci-23.1-b30",
+        "warmupIterations" : 2,
+        "warmupTime" : "300 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "300 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "size" : "1000"
+        },
+        "primaryMetric" : {
+            "score" : 5.541325218581605,
+            "scoreError" : 0.5374661936785664,
+            "scoreConfidence" : [
+                5.003859024903038,
+                6.078791412260172
+            ],
+            "scorePercentiles" : {
+                "0.0" : 5.518534478470404,
+                "50.0" : 5.530849420357703,
+                "90.0" : 5.574591756916709,
+                "95.0" : 5.574591756916709,
+                "99.0" : 5.574591756916709,
+                "99.9" : 5.574591756916709,
+                "99.99" : 5.574591756916709,
+                "99.999" : 5.574591756916709,
+                "99.9999" : 5.574591756916709,
+                "100.0" : 5.574591756916709
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    5.530849420357703,
+                    5.574591756916709,
+                    5.518534478470404
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "me.maybeizen.zentpa.RequestStoreBenchmark.indexedIncomingCount",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+        "jvmArgs" : [
+            "-XX:ThreadPriorityPolicy=1",
+            "-XX:+UnlockExperimentalVMOptions",
+            "-XX:+EnableJVMCIProduct",
+            "-XX:-UnlockExperimentalVMOptions",
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.2+13-jvmci-23.1-b30",
+        "warmupIterations" : 2,
+        "warmupTime" : "300 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "300 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "size" : "10000"
+        },
+        "primaryMetric" : {
+            "score" : 5.847725369409548,
+            "scoreError" : 0.7857444774554982,
+            "scoreConfidence" : [
+                5.061980891954049,
+                6.633469846865046
+            ],
+            "scorePercentiles" : {
+                "0.0" : 5.818330389563515,
+                "50.0" : 5.827682155465579,
+                "90.0" : 5.897163563199548,
+                "95.0" : 5.897163563199548,
+                "99.0" : 5.897163563199548,
+                "99.9" : 5.897163563199548,
+                "99.99" : 5.897163563199548,
+                "99.999" : 5.897163563199548,
+                "99.9999" : 5.897163563199548,
+                "100.0" : 5.897163563199548
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    5.897163563199548,
+                    5.818330389563515,
+                    5.827682155465579
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "me.maybeizen.zentpa.RequestStoreBenchmark.indexedOutgoingLookup",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+        "jvmArgs" : [
+            "-XX:ThreadPriorityPolicy=1",
+            "-XX:+UnlockExperimentalVMOptions",
+            "-XX:+EnableJVMCIProduct",
+            "-XX:-UnlockExperimentalVMOptions",
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.2+13-jvmci-23.1-b30",
+        "warmupIterations" : 2,
+        "warmupTime" : "300 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "300 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "size" : "100"
+        },
+        "primaryMetric" : {
+            "score" : 4.262505519442072,
+            "scoreError" : 0.5983058944961092,
+            "scoreConfidence" : [
+                3.6641996249459625,
+                4.860811413938181
+            ],
+            "scorePercentiles" : {
+                "0.0" : 4.237275739082204,
+                "50.0" : 4.250663989551523,
+                "90.0" : 4.299576829692486,
+                "95.0" : 4.299576829692486,
+                "99.0" : 4.299576829692486,
+                "99.9" : 4.299576829692486,
+                "99.99" : 4.299576829692486,
+                "99.999" : 4.299576829692486,
+                "99.9999" : 4.299576829692486,
+                "100.0" : 4.299576829692486
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    4.237275739082204,
+                    4.299576829692486,
+                    4.250663989551523
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "me.maybeizen.zentpa.RequestStoreBenchmark.indexedOutgoingLookup",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+        "jvmArgs" : [
+            "-XX:ThreadPriorityPolicy=1",
+            "-XX:+UnlockExperimentalVMOptions",
+            "-XX:+EnableJVMCIProduct",
+            "-XX:-UnlockExperimentalVMOptions",
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.2+13-jvmci-23.1-b30",
+        "warmupIterations" : 2,
+        "warmupTime" : "300 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "300 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "size" : "1000"
+        },
+        "primaryMetric" : {
+            "score" : 4.179377953277487,
+            "scoreError" : 0.15764071004019703,
+            "scoreConfidence" : [
+                4.02173724323729,
+                4.337018663317684
+            ],
+            "scorePercentiles" : {
+                "0.0" : 4.1694058176893485,
+                "50.0" : 4.184079168117352,
+                "90.0" : 4.184648874025759,
+                "95.0" : 4.184648874025759,
+                "99.0" : 4.184648874025759,
+                "99.9" : 4.184648874025759,
+                "99.99" : 4.184648874025759,
+                "99.999" : 4.184648874025759,
+                "99.9999" : 4.184648874025759,
+                "100.0" : 4.184648874025759
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    4.184648874025759,
+                    4.184079168117352,
+                    4.1694058176893485
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "me.maybeizen.zentpa.RequestStoreBenchmark.indexedOutgoingLookup",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+        "jvmArgs" : [
+            "-XX:ThreadPriorityPolicy=1",
+            "-XX:+UnlockExperimentalVMOptions",
+            "-XX:+EnableJVMCIProduct",
+            "-XX:-UnlockExperimentalVMOptions",
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.2+13-jvmci-23.1-b30",
+        "warmupIterations" : 2,
+        "warmupTime" : "300 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "300 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "size" : "10000"
+        },
+        "primaryMetric" : {
+            "score" : 4.242020823834536,
+            "scoreError" : 3.076970802520344,
+            "scoreConfidence" : [
+                1.1650500213141917,
+                7.3189916263548795
+            ],
+            "scorePercentiles" : {
+                "0.0" : 4.142798037603827,
+                "50.0" : 4.146504553399226,
+                "90.0" : 4.436759880500556,
+                "95.0" : 4.436759880500556,
+                "99.0" : 4.436759880500556,
+                "99.9" : 4.436759880500556,
+                "99.99" : 4.436759880500556,
+                "99.999" : 4.436759880500556,
+                "99.9999" : 4.436759880500556,
+                "100.0" : 4.436759880500556
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    4.436759880500556,
+                    4.146504553399226,
+                    4.142798037603827
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "me.maybeizen.zentpa.RequestStoreBenchmark.scannedExpiryNoDueRequests",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+        "jvmArgs" : [
+            "-XX:ThreadPriorityPolicy=1",
+            "-XX:+UnlockExperimentalVMOptions",
+            "-XX:+EnableJVMCIProduct",
+            "-XX:-UnlockExperimentalVMOptions",
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.2+13-jvmci-23.1-b30",
+        "warmupIterations" : 2,
+        "warmupTime" : "300 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "300 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "size" : "100"
+        },
+        "primaryMetric" : {
+            "score" : 112.28839326271259,
+            "scoreError" : 2.507510912557604,
+            "scoreConfidence" : [
+                109.78088235015498,
+                114.7959041752702
+            ],
+            "scorePercentiles" : {
+                "0.0" : 112.19945832043442,
+                "50.0" : 112.2190227042502,
+                "90.0" : 112.44669876345313,
+                "95.0" : 112.44669876345313,
+                "99.0" : 112.44669876345313,
+                "99.9" : 112.44669876345313,
+                "99.99" : 112.44669876345313,
+                "99.999" : 112.44669876345313,
+                "99.9999" : 112.44669876345313,
+                "100.0" : 112.44669876345313
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    112.44669876345313,
+                    112.19945832043442,
+                    112.2190227042502
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "me.maybeizen.zentpa.RequestStoreBenchmark.scannedExpiryNoDueRequests",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+        "jvmArgs" : [
+            "-XX:ThreadPriorityPolicy=1",
+            "-XX:+UnlockExperimentalVMOptions",
+            "-XX:+EnableJVMCIProduct",
+            "-XX:-UnlockExperimentalVMOptions",
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.2+13-jvmci-23.1-b30",
+        "warmupIterations" : 2,
+        "warmupTime" : "300 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "300 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "size" : "1000"
+        },
+        "primaryMetric" : {
+            "score" : 1000.0749592338165,
+            "scoreError" : 111.08236865205853,
+            "scoreConfidence" : [
+                888.9925905817579,
+                1111.157327885875
+            ],
+            "scorePercentiles" : {
+                "0.0" : 995.1769927938743,
+                "50.0" : 998.1557709385903,
+                "90.0" : 1006.8921139689846,
+                "95.0" : 1006.8921139689846,
+                "99.0" : 1006.8921139689846,
+                "99.9" : 1006.8921139689846,
+                "99.99" : 1006.8921139689846,
+                "99.999" : 1006.8921139689846,
+                "99.9999" : 1006.8921139689846,
+                "100.0" : 1006.8921139689846
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    998.1557709385903,
+                    1006.8921139689846,
+                    995.1769927938743
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "me.maybeizen.zentpa.RequestStoreBenchmark.scannedExpiryNoDueRequests",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+        "jvmArgs" : [
+            "-XX:ThreadPriorityPolicy=1",
+            "-XX:+UnlockExperimentalVMOptions",
+            "-XX:+EnableJVMCIProduct",
+            "-XX:-UnlockExperimentalVMOptions",
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.2+13-jvmci-23.1-b30",
+        "warmupIterations" : 2,
+        "warmupTime" : "300 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "300 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "size" : "10000"
+        },
+        "primaryMetric" : {
+            "score" : 14280.398682568899,
+            "scoreError" : 22735.969812315558,
+            "scoreConfidence" : [
+                -8455.571129746659,
+                37016.36849488446
+            ],
+            "scorePercentiles" : {
+                "0.0" : 12845.218640294546,
+                "50.0" : 14906.906765348698,
+                "90.0" : 15089.070642063452,
+                "95.0" : 15089.070642063452,
+                "99.0" : 15089.070642063452,
+                "99.9" : 15089.070642063452,
+                "99.99" : 15089.070642063452,
+                "99.999" : 15089.070642063452,
+                "99.9999" : 15089.070642063452,
+                "100.0" : 15089.070642063452
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    15089.070642063452,
+                    14906.906765348698,
+                    12845.218640294546
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "me.maybeizen.zentpa.RequestStoreBenchmark.scannedIncomingCount",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+        "jvmArgs" : [
+            "-XX:ThreadPriorityPolicy=1",
+            "-XX:+UnlockExperimentalVMOptions",
+            "-XX:+EnableJVMCIProduct",
+            "-XX:-UnlockExperimentalVMOptions",
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.2+13-jvmci-23.1-b30",
+        "warmupIterations" : 2,
+        "warmupTime" : "300 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "300 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "size" : "100"
+        },
+        "primaryMetric" : {
+            "score" : 120.444702104406,
+            "scoreError" : 15.226844582896847,
+            "scoreConfidence" : [
+                105.21785752150916,
+                135.67154668730285
+            ],
+            "scorePercentiles" : {
+                "0.0" : 119.52625952562744,
+                "50.0" : 120.65101519220123,
+                "90.0" : 121.15683159538936,
+                "95.0" : 121.15683159538936,
+                "99.0" : 121.15683159538936,
+                "99.9" : 121.15683159538936,
+                "99.99" : 121.15683159538936,
+                "99.999" : 121.15683159538936,
+                "99.9999" : 121.15683159538936,
+                "100.0" : 121.15683159538936
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    120.65101519220123,
+                    119.52625952562744,
+                    121.15683159538936
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "me.maybeizen.zentpa.RequestStoreBenchmark.scannedIncomingCount",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+        "jvmArgs" : [
+            "-XX:ThreadPriorityPolicy=1",
+            "-XX:+UnlockExperimentalVMOptions",
+            "-XX:+EnableJVMCIProduct",
+            "-XX:-UnlockExperimentalVMOptions",
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.2+13-jvmci-23.1-b30",
+        "warmupIterations" : 2,
+        "warmupTime" : "300 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "300 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "size" : "1000"
+        },
+        "primaryMetric" : {
+            "score" : 1291.7970693116638,
+            "scoreError" : 342.4820056943959,
+            "scoreConfidence" : [
+                949.3150636172679,
+                1634.2790750060597
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1279.8151969021076,
+                "50.0" : 1282.1439539265405,
+                "90.0" : 1313.4320571063436,
+                "95.0" : 1313.4320571063436,
+                "99.0" : 1313.4320571063436,
+                "99.9" : 1313.4320571063436,
+                "99.99" : 1313.4320571063436,
+                "99.999" : 1313.4320571063436,
+                "99.9999" : 1313.4320571063436,
+                "100.0" : 1313.4320571063436
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    1313.4320571063436,
+                    1282.1439539265405,
+                    1279.8151969021076
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "me.maybeizen.zentpa.RequestStoreBenchmark.scannedIncomingCount",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+        "jvmArgs" : [
+            "-XX:ThreadPriorityPolicy=1",
+            "-XX:+UnlockExperimentalVMOptions",
+            "-XX:+EnableJVMCIProduct",
+            "-XX:-UnlockExperimentalVMOptions",
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.2+13-jvmci-23.1-b30",
+        "warmupIterations" : 2,
+        "warmupTime" : "300 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "300 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "size" : "10000"
+        },
+        "primaryMetric" : {
+            "score" : 21722.104266394086,
+            "scoreError" : 3214.9925057027526,
+            "scoreConfidence" : [
+                18507.111760691332,
+                24937.09677209684
+            ],
+            "scorePercentiles" : {
+                "0.0" : 21539.435584583363,
+                "50.0" : 21735.790556199303,
+                "90.0" : 21891.086658399592,
+                "95.0" : 21891.086658399592,
+                "99.0" : 21891.086658399592,
+                "99.9" : 21891.086658399592,
+                "99.99" : 21891.086658399592,
+                "99.999" : 21891.086658399592,
+                "99.9999" : 21891.086658399592,
+                "100.0" : 21891.086658399592
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    21891.086658399592,
+                    21539.435584583363,
+                    21735.790556199303
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "me.maybeizen.zentpa.RequestStoreBenchmark.scannedOutgoingLookup",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+        "jvmArgs" : [
+            "-XX:ThreadPriorityPolicy=1",
+            "-XX:+UnlockExperimentalVMOptions",
+            "-XX:+EnableJVMCIProduct",
+            "-XX:-UnlockExperimentalVMOptions",
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.2+13-jvmci-23.1-b30",
+        "warmupIterations" : 2,
+        "warmupTime" : "300 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "300 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "size" : "100"
+        },
+        "primaryMetric" : {
+            "score" : 21.35267820832613,
+            "scoreError" : 30.35272401795771,
+            "scoreConfidence" : [
+                -9.00004580963158,
+                51.70540222628384
+            ],
+            "scorePercentiles" : {
+                "0.0" : 20.247218593805663,
+                "50.0" : 20.544715479991734,
+                "90.0" : 23.266100551180998,
+                "95.0" : 23.266100551180998,
+                "99.0" : 23.266100551180998,
+                "99.9" : 23.266100551180998,
+                "99.99" : 23.266100551180998,
+                "99.999" : 23.266100551180998,
+                "99.9999" : 23.266100551180998,
+                "100.0" : 23.266100551180998
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    23.266100551180998,
+                    20.247218593805663,
+                    20.544715479991734
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "me.maybeizen.zentpa.RequestStoreBenchmark.scannedOutgoingLookup",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+        "jvmArgs" : [
+            "-XX:ThreadPriorityPolicy=1",
+            "-XX:+UnlockExperimentalVMOptions",
+            "-XX:+EnableJVMCIProduct",
+            "-XX:-UnlockExperimentalVMOptions",
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.2+13-jvmci-23.1-b30",
+        "warmupIterations" : 2,
+        "warmupTime" : "300 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "300 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "size" : "1000"
+        },
+        "primaryMetric" : {
+            "score" : 21.07910278825821,
+            "scoreError" : 9.620125775846393,
+            "scoreConfidence" : [
+                11.458977012411818,
+                30.699228564104605
+            ],
+            "scorePercentiles" : {
+                "0.0" : 20.480759980956936,
+                "50.0" : 21.280566002855853,
+                "90.0" : 21.47598238096185,
+                "95.0" : 21.47598238096185,
+                "99.0" : 21.47598238096185,
+                "99.9" : 21.47598238096185,
+                "99.99" : 21.47598238096185,
+                "99.999" : 21.47598238096185,
+                "99.9999" : 21.47598238096185,
+                "100.0" : 21.47598238096185
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    20.480759980956936,
+                    21.280566002855853,
+                    21.47598238096185
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "me.maybeizen.zentpa.RequestStoreBenchmark.scannedOutgoingLookup",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+        "jvmArgs" : [
+            "-XX:ThreadPriorityPolicy=1",
+            "-XX:+UnlockExperimentalVMOptions",
+            "-XX:+EnableJVMCIProduct",
+            "-XX:-UnlockExperimentalVMOptions",
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "21.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.2+13-jvmci-23.1-b30",
+        "warmupIterations" : 2,
+        "warmupTime" : "300 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "300 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "size" : "10000"
+        },
+        "primaryMetric" : {
+            "score" : 21.078236929964216,
+            "scoreError" : 3.991796156931512,
+            "scoreConfidence" : [
+                17.086440773032706,
+                25.070033086895727
+            ],
+            "scorePercentiles" : {
+                "0.0" : 20.844052724644214,
+                "50.0" : 21.113210649479868,
+                "90.0" : 21.27744741576856,
+                "95.0" : 21.27744741576856,
+                "99.0" : 21.27744741576856,
+                "99.9" : 21.27744741576856,
+                "99.99" : 21.27744741576856,
+                "99.999" : 21.27744741576856,
+                "99.9999" : 21.27744741576856,
+                "100.0" : 21.27744741576856
+            },
+            "scoreUnit" : "ns/op",
+            "rawData" : [
+                [
+                    21.113210649479868,
+                    20.844052724644214,
+                    21.27744741576856
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    }
+]
+
+
